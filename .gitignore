@@ -4,3 +4,5 @@ dist/
 _site/
 .DS_Store
 packages/core/AGENTS.md
+packages/*/LICENSE
+packages/*/NOTICE

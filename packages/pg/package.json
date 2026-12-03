@@ -13,13 +13,17 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "LICENSE",
+    "NOTICE"
   ],
   "publishConfig": {
     "registry": "https://cockroachlabs.github.io/cockroachdb-typescript-library/"
   },
   "scripts": {
-    "build": "tsc -b"
+    "build": "tsc -b",
+    "prepack": "cp ../../LICENSE ./LICENSE && cp ../../NOTICE ./NOTICE",
+    "postpack": "rm -f ./LICENSE ./NOTICE"
   },
   "dependencies": {
     "@cockroachdb/core": "^0.2.0",
