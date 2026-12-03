@@ -14,14 +14,16 @@
   },
   "files": [
     "dist",
-    "AGENTS.md"
+    "AGENTS.md",
+    "LICENSE",
+    "NOTICE"
   ],
   "publishConfig": {
     "registry": "https://cockroachlabs.github.io/cockroachdb-typescript-library/"
   },
   "scripts": {
     "build": "tsc -b",
-    "prepack": "cp ../../docs/agents/AGENTS.md ./AGENTS.md",
-    "postpack": "rm -f ./AGENTS.md"
+    "prepack": "cp ../../docs/agents/AGENTS.md ./AGENTS.md && cp ../../LICENSE ./LICENSE && cp ../../NOTICE ./NOTICE",
+    "postpack": "rm -f ./AGENTS.md ./LICENSE ./NOTICE"
   }
 }
